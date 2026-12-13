@@ -1,0 +1,16 @@
+torch==2.5.1
+transformers>=4.46
+datasets>=2.19
+kagglehub
+pandas
+numpy
+scipy
+scikit-learn
+pynvml
+pyarrow
+einops
+openpyxl
+spikingjelly
+matplotlib
+mamba-ssm      # Mamba arm only (CUDA build)
+causal-conv1d  # Mamba arm only (CUDA build)
