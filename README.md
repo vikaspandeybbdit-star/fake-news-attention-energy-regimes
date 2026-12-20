@@ -1,6 +1,6 @@
 # When do alternatives to dense attention save GPU energy in fake news detection? Code and results
 
-Code and result tables for the manuscript "When Do Alternatives to Dense Attention Save GPU Energy in Fake News Detection?" by Vikas Pandey, Akhilesh Sharma, P. D. Singh and Avishek Chakraborty. The study trains long-document models (chunked BERT, Longformer, Mamba, Linformer and Performer retrofits) at 512 to 2,048 tokens, compares per-example stopping of an Energy-Based Transformer (EBT) with BERT early exit, records spike activity in a spiking transformer, runs a Hindi transfer check, and measures every model with the NVML energy counter of a 70 W Tesla T4 at batch sizes from 1 to 64 in two sessions.
+Code and result tables for the manuscript "When Do Alternatives to Dense Attention Save GPU Energy in Fake News Detection?" by Vikas Pandey, Aman Jolly, Rakesh Nayak, Jitesh R. Shinde, Ganesh Shridhar Raghtate and Sankalp Paliwal (corresponding author). The study trains long-document models (chunked BERT, Longformer, Mamba, Linformer and Performer retrofits) at 512 to 2,048 tokens, compares per-example stopping of an Energy-Based Transformer (EBT) with BERT early exit, records spike activity in a spiking transformer, runs a Hindi transfer check, and measures every model with the NVML energy counter of a 70 W Tesla T4 at batch sizes from 1 to 64 in two sessions.
 
 ## Contents
 
